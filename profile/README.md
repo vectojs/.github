@@ -36,8 +36,8 @@ bun add @vectojs/core @vectojs/ui
 ```
 
 ```typescript
-import { Scene, Stack } from '@vectojs/core';
-import { Button, Text } from '@vectojs/ui';
+import { Scene } from '@vectojs/core';
+import { Button, Text, Stack } from '@vectojs/ui';
 
 // Initialize full-screen scene
 const canvas = document.getElementById('my-canvas') as HTMLCanvasElement;
