@@ -1,4 +1,11 @@
-# VectoJS 🌲
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.vectojs.org/brand/vectojs-logo-dark-512.png">
+    <img src="https://cdn.vectojs.org/brand/vectojs-logo-light-512.png" alt="VectoJS" width="340">
+  </picture>
+</p>
+
+<h1 align="center">VectoJS</h1>
 
 > **Canvas-native UI runtime with a Virtual Math Tree, semantic accessibility projection, WebGL/WebGPU backends, and agent-drivable controls.**
 
@@ -11,6 +18,7 @@ Welcome to the official GitHub organization of **VectoJS**. We are building a mo
 * **⚡ WebGPU & WebGL Native**: Seamlessly transitions from high-efficiency Canvas 2D to compute-heavy WebGPU particle simulations.
 * **🌲 Virtual Math Tree (VMT)**: Core scene-graph architecture managing hierarchical transformations, layout reflows, and transitions.
 * **♿ Semantic DOM Projection**: Bridges canvas rendering with screen-readers by dynamically synthesizing and mapping readable semantic accessibility nodes.
+* **⌨️ Full Keyboard & AT Support**: Composite widgets (tree, grid, menu, tabs, radio group) ship real WAI-ARIA roles with roving-tabindex keyboard models, plus forced-colors (High Contrast) awareness.
 * **🤖 Agent-Friendly Architecture**: Specially structured hooks and selectors that allow AI coding assistants (like Gemini and Claude) to inspect, drive, and write UI components natively.
 
 ---
@@ -19,7 +27,7 @@ Welcome to the official GitHub organization of **VectoJS**. We are building a mo
 
 | Repository | Description | Status |
 | :--- | :--- | :--- |
-| [**vectojs**](https://github.com/vectojs/vectojs) | The core Bun monorepo housing `@vectojs/core`, `@vectojs/ui`, `@vectojs/three`, and `@vectojs/video-exporter`. | `Stable (v1.0.0)` |
+| [**vectojs**](https://github.com/vectojs/vectojs) | The core Bun monorepo: `core`, `ui`, `text`, `layout`, `math`, `animation`, `markdown`, `three`, `devtools`, `graph3d`, `video-exporter`. | `Active` |
 | [**vectojs-website**](https://github.com/vectojs/vectojs-website) | The official documentation site and reference guides, powered by Astro. | `Live (vectojs.org)` |
 | [**vectojs-gallery**](https://github.com/vectojs/vectojs-gallery) | The VectoJS Native community showcase site. A full Full-Canvas app. | `Live (gallery.vectojs.org)` |
 | [**vectojs-skills**](https://github.com/vectojs/vectojs-skills) | System prompts, coding patterns, and agentic workflows to pair-program VectoJS. | `Active` |
@@ -56,6 +64,6 @@ scene.start();
 
 ## 🤝 Join the Show!
 
-We welcome all developers to contribute and submit their creations. 
+We welcome all developers to contribute and submit their creations.
 - To showcase your creative work (animations, math-art, games), submit a Pull Request to [**vectojs-gallery**](https://github.com/vectojs/vectojs-gallery) following the sandboxed contribution guidelines.
 - To improve the runtime or report issues, head over to the [**vectojs**](https://github.com/vectojs/vectojs) monorepo.
