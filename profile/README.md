@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.vectojs.org/brand/vectojs-logo-dark-512.png">
-    <img src="https://cdn.vectojs.org/brand/vectojs-logo-light-512.png" alt="VectoJS" width="340">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.vectojs.org/brand/vectojs-logo-dark.svg">
+    <img src="https://cdn.vectojs.org/brand/vectojs-logo-light.svg" alt="VectoJS" width="340">
   </picture>
 </p>
 
